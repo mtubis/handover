@@ -31,5 +31,10 @@
     "vite-plugin-pwa": "^2.0.0",
     "vitest": "^4.1.12"
   },
+  "overrides": {
+    "workbox-build": {
+      "glob": "^15.0.21"
+    }
+  },
   "license": "MIT"
 }
